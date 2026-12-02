@@ -128,5 +128,8 @@ feeds are limited to http(s). Settings and saved candidates stay in the browser'
 
 ## License
 
-MIT. Data and imagery remain the property of their providers and are used under their
-open-data terms.
+Copyright 2026 Samuel Akosa Onyejekwe. Licensed under the [Apache License 2.0](LICENSE).
+
+You may use and adapt this project, but you must keep the [NOTICE](NOTICE) file and credit the author: **"Based on AnalogScope by Samuel Akosa Onyejekwe"**, with a link to this repository.
+
+Bundled Leaflet keeps its own licence. Data and imagery remain the property of their providers and are used under their open-data terms.
